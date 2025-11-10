@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Loan Term",
+  "Type": "Element",
+  "TaxonomyType": "Dropdown",
+  "Id": "-B0p5FFuakSHTjjl4AuRNg",
+  "Reference": "k43l0dCojUyB8MsEX4u8sw/-B0p5FFuakSHTjjl4AuRNg",
+  "ParentRef": "k43l0dCojUyB8MsEX4u8sw/LovWZPDUcUKFZ2iFmj3EFQ",
+  "Created": "2025-11-10T09:11:14.1875387Z",
+  "Updated": "2025-11-10T09:11:14.1875387Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

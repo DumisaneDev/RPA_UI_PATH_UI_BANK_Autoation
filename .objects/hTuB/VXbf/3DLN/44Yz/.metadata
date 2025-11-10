@@ -1,0 +1,16 @@
+﻿{
+  "Name": "btnApplyLoan",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "44YzWfKE1UOdo0bsJPfAmA",
+  "Reference": "k43l0dCojUyB8MsEX4u8sw/44YzWfKE1UOdo0bsJPfAmA",
+  "ParentRef": "k43l0dCojUyB8MsEX4u8sw/3DLND-FC5U-UnK3TonqKVw",
+  "Created": "2025-11-10T08:44:03.6707776Z",
+  "Updated": "2025-11-10T08:45:21.5286956Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

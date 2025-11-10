@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Submit Loan Application",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "0xIzAKHqGUW0t16AO3Upyw",
+  "Reference": "k43l0dCojUyB8MsEX4u8sw/0xIzAKHqGUW0t16AO3Upyw",
+  "ParentRef": "k43l0dCojUyB8MsEX4u8sw/LovWZPDUcUKFZ2iFmj3EFQ",
+  "Created": "2025-11-10T09:11:14.4596727Z",
+  "Updated": "2025-11-10T09:11:14.4596727Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

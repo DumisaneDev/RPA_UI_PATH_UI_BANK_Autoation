@@ -1,0 +1,15 @@
+﻿{
+  "Name": "Loans",
+  "Type": "Screen",
+  "Id": "OuyGy0a6Xk6QjlqOokH57w",
+  "Reference": "k43l0dCojUyB8MsEX4u8sw/OuyGy0a6Xk6QjlqOokH57w",
+  "ParentRef": "k43l0dCojUyB8MsEX4u8sw/VXbfZTlHPEK-5k4Kkk96tw",
+  "Created": "2025-11-10T08:59:20.4727338Z",
+  "Updated": "2025-11-10T08:59:32.2769449Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

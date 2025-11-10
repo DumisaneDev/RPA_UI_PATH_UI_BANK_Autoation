@@ -1,0 +1,15 @@
+﻿{
+  "Name": "Home",
+  "Type": "Screen",
+  "Id": "3DLND-FC5U-UnK3TonqKVw",
+  "Reference": "k43l0dCojUyB8MsEX4u8sw/3DLND-FC5U-UnK3TonqKVw",
+  "ParentRef": "k43l0dCojUyB8MsEX4u8sw/VXbfZTlHPEK-5k4Kkk96tw",
+  "Created": "2025-11-10T08:40:40.2791527Z",
+  "Updated": "2025-11-10T08:42:35.378884Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

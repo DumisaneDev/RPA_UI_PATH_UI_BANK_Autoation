@@ -1,0 +1,16 @@
+﻿{
+  "Name": "txtIncome",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "MnG62id8tUC57cosQgb7LA",
+  "Reference": "k43l0dCojUyB8MsEX4u8sw/MnG62id8tUC57cosQgb7LA",
+  "ParentRef": "k43l0dCojUyB8MsEX4u8sw/LovWZPDUcUKFZ2iFmj3EFQ",
+  "Created": "2025-11-10T11:25:27.0588562Z",
+  "Updated": "2025-11-10T11:27:50.8821068Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

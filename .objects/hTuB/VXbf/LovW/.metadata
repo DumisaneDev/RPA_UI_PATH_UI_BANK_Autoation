@@ -1,0 +1,15 @@
+﻿{
+  "Name": "LoanForm",
+  "Type": "Screen",
+  "Id": "LovWZPDUcUKFZ2iFmj3EFQ",
+  "Reference": "k43l0dCojUyB8MsEX4u8sw/LovWZPDUcUKFZ2iFmj3EFQ",
+  "ParentRef": "k43l0dCojUyB8MsEX4u8sw/VXbfZTlHPEK-5k4Kkk96tw",
+  "Created": "2025-11-10T09:08:35.0500397Z",
+  "Updated": "2025-11-10T09:09:06.5653093Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
